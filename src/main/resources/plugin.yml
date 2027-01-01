@@ -1,0 +1,15 @@
+name: ChallengeWheelPlugin
+main: com.pvortex.wheel.ChallengeWheelPlugin
+version: 2.0.0
+api-version: '1.21'
+author: pVorteX
+commands:
+  wheel:
+    description: Real 3D Challenge Wheel and Challenge World
+    usage: /wheel <setup|spin|leave|reload|remove>
+    permission: challengewheel.use
+permissions:
+  challengewheel.use:
+    default: true
+  challengewheel.admin:
+    default: op
